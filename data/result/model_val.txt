@@ -1,0 +1,1 @@
+epoch= 7, accuracy= 0.721014, rmse= 0.431410, auc= 0.787086
